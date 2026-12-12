@@ -1,5 +1,7 @@
 # Zoe Autonomy
 
+![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
+
 **Zoe plus the complete master measurement–action equation is Autonomy: full self-government of goals, proposals, valuation, selection, and execution within Zoe's internal state domain.**
 
 ## Informal explanation
