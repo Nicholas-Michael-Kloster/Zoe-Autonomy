@@ -1,3 +1,5 @@
+> **Consolidated Repository Notice:** `Zoe-Autonomy` is now maintained inside [**Zoe**](https://github.com/Nicholas-Michael-Kloster/Zoe/tree/main/components/Zoe-Autonomy).
+
 # Zoe Autonomy
 
 ![](https://komarev.com/ghpvc/?username=Ablation-Tool&color=grey)
