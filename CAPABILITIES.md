@@ -72,7 +72,7 @@ GitHub uses the existing authenticated `gh` CLI:
 
 ```bash
 zoe-autonomy capabilities github --path user
-zoe-autonomy capabilities github --path repos/Ablation-Tool/Zoe-Autonomy/issues
+zoe-autonomy capabilities github --path repos/Nicholas-Michael-Kloster/Zoe-Autonomy/issues
 ```
 
 No credential value is included in capability evidence.

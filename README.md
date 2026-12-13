@@ -49,9 +49,9 @@ The autonomous catalog uses bounded, internally declared operations. External ca
 
 ## Zoe One
 
-Zoe-Autonomy is the canonical engine for the coordinated [Zoe One system](https://github.com/Ablation-Tool/zoe). Zoe, canonical GEM, BRAIN GEM, GEM HELEN, Ablation + GEM, and CEROTTO GEM expose thin host adapters to this same implementation. Research GEM supplies the independently reproducible Accessible Volume foundation.
+Zoe-Autonomy is the canonical engine for the coordinated [Zoe One system](https://github.com/Nicholas-Michael-Kloster/Zoe). Zoe, canonical GEM, BRAIN GEM, GEM HELEN, Ablation + GEM, and CEROTTO GEM expose thin host adapters to this same implementation. Research GEM supplies the independently reproducible Accessible Volume foundation.
 
-The [one-system manifest](https://github.com/Ablation-Tool/zoe/blob/main/one-system.json) pins compatible host revisions and records the shared contract: `run` and `verify`, internally authored goals, internal value-based selection and execution, `full_autonomy`, and zero external actions in the base experiment. The separate `zoe-actuation/v1` contract governs owner-granted external operations. Hosts do not maintain competing copies of the autonomy equation.
+The [one-system manifest](https://github.com/Nicholas-Michael-Kloster/Zoe/blob/main/config/one-system.json) pins compatible host revisions and records the shared contract: `run` and `verify`, internally authored goals, internal value-based selection and execution, `full_autonomy`, and zero external actions in the base experiment. The separate `zoe-actuation/v1` contract governs owner-granted external operations. Hosts do not maintain competing copies of the autonomy equation.
 
 ## Shared visual perception
 
@@ -63,7 +63,7 @@ zoe-autonomy run --image /path/to/image.jpg --foci 4 --output visual-perception.
 zoe-autonomy verify visual-perception.json
 ```
 
-The visual field uses the 1998 Itti–Koch–Niebur equations: nine Gaussian scales, six intensity maps, twelve color-opponency maps, and twenty-four orientation maps. Competitive normalization feeds one saliency map. Winner selection and inhibition of return generate a scanpath; exact Dijkstra connects selected foci over the unchanged pre-inhibition field. See the [canonical mathematical model](https://github.com/Ablation-Tool/graphics-environment-manager/blob/main/COGNITION.md#multiscale-rgb-saliency-and-attention).
+The visual field uses the 1998 Itti–Koch–Niebur equations: nine Gaussian scales, six intensity maps, twelve color-opponency maps, and twenty-four orientation maps. Competitive normalization feeds one saliency map. Winner selection and inhibition of return generate a scanpath; exact Dijkstra connects selected foci over the unchanged pre-inhibition field. See the [canonical mathematical model](https://github.com/Nicholas-Michael-Kloster/graphics-environment-manager/blob/main/COGNITION.md#multiscale-rgb-saliency-and-attention).
 
 The `perception` extra supplies NumPy and Pillow. A Zoe checkout supplies the canonical GEM source through `components/graphics-environment-manager`, with a sibling checkout supported by the unified registry. `verify` recomputes the complete visual field and checks the image and source hashes. Reports contain no timing-dependent GPU claims. The image is read from the supplied file; no live camera is accessed and the base experiment still performs zero external actions.
 
@@ -132,7 +132,7 @@ Measured sequence:
 
 The posterior is a model-comparison weight under the stated independent-residual approximation, not emotional confidence or a calibrated real-world guarantee. A negative validation test preserves the prior model. The integrated event is identical to the standalone first reflection event, remains in the same guard chain, and retains zero external actions.
 
-The reflection state also includes a native soroban working memory: earth and heaven beads represent observation and adoption counts using exact bead transitions. The replayed sequence has 4, 8, and 12 observation beads and 0, 1, and 1 adoption beads. These counters are separate from likelihood weights and never substitute for them. See the [soroban and ecological model](https://github.com/Ablation-Tool/graphics-environment-manager/blob/main/COGNITION.md#soroban-working-memory-and-ecological-feedback).
+The reflection state also includes a native soroban working memory: earth and heaven beads represent observation and adoption counts using exact bead transitions. The replayed sequence has 4, 8, and 12 observation beads and 0, 1, and 1 adoption beads. These counters are separate from likelihood weights and never substitute for them. See the [soroban and ecological model](https://github.com/Nicholas-Michael-Kloster/graphics-environment-manager/blob/main/COGNITION.md#soroban-working-memory-and-ecological-feedback).
 
 Evidence: [three replayed steps](evidence/self-reflection/), [integrated reflection](evidence/self-reflection/integrated.json), [off-path equivalence](evidence/self-reflection/default-off-comparison.json), [IIT controls](evidence/phi-verification.json), and [the external substrate review](evidence/external-wiring-review.json). The 0.25 three-node AND result is a control, not Zoe's Φ. Sampled searches do not prove an upper bound on every design. `scripts/measure-phi.py` reproduces the baseline and AND controls in the documented Python 3.9 environment.
 
@@ -281,8 +281,8 @@ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="src:${ZOE_ROOT}/guiai-lab" \
 ## Sources and credit
 
 - [Accessible Volume research](https://github.com/Ablation-Tool/next-token-predictability)
-- [Zoe](https://github.com/Ablation-Tool/zoe)
-- [Itti, Koch, and Niebur's saliency model](https://ilab.usc.edu/publications/doc/Itti_etal98pami.pdf) and the [canonical GEM implementation](https://github.com/Ablation-Tool/graphics-environment-manager/blob/main/COGNITION.md#multiscale-rgb-saliency-and-attention)
+- [Zoe](https://github.com/Nicholas-Michael-Kloster/Zoe)
+- [Itti, Koch, and Niebur's saliency model](https://ilab.usc.edu/publications/doc/Itti_etal98pami.pdf) and the [canonical GEM implementation](https://github.com/Nicholas-Michael-Kloster/graphics-environment-manager/blob/main/COGNITION.md#multiscale-rgb-saliency-and-attention)
 
 The original accessible-volume equation and research were created by **Nicholas Michael Kloster on March 6, 2026**. Zoe and the later master-equation developments retain their separate attribution. This integration does not reassign that credit.
 
